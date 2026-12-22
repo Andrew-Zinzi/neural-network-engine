@@ -4,10 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="abd13720-44b7-4097-b015-a4b6993f9295" name="Changes" comment="Merge branch 'main' of https://github.com/Andrew-Zinzi/neural-network-engine&#10;# Please enter a commit message to explain why this merge is necessary,&#10;# especially if it merges an updated upstream into a topic branch.&#10;#&#10;# Lines starting with '#' will be ignored, and an empty message aborts&#10;# the commit.&#10;&#10;merge everything onto one branch">
+    <list default="true" id="abd13720-44b7-4097-b015-a4b6993f9295" name="Changes" comment="complete lesson 1, implement a single neuron and calculate weighted sum plus bias in forward method">
+      <change afterPath="$PROJECT_DIR$/activations.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/neuron.py" beforeDir="false" afterPath="$PROJECT_DIR$/neuron.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -38,61 +37,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000000000000235" />
-      <entry key="S2" value="1.00062838417097" />
-      <entry key="S5" value="1.0791541136322913" />
-      <entry key="S10" value="1.4095610681248083" />
-      <entry key="S30" value="2.6475983276188444" />
-      <entry key="S60" value="4.062324870085448" />
-      <entry key="M2" value="7.879768163993918" />
-      <entry key="M5" value="26.64132895293995" />
-      <entry key="M10" value="61.282841171511414" />
-      <entry key="M15" value="88.18544030516735" />
-      <entry key="M30" value="133.16470350170187" />
-      <entry key="H1" value="166.63270863847373" />
-      <entry key="H2" value="187.2339784836694" />
-      <entry key="H4" value="198.68972922495098" />
-      <entry key="D1" value="208.88603714624864" />
-      <entry key="W1" value="210.69644125506824" />
+      <entry key="MS100" value="1.0000007369075865" />
+      <entry key="MS500" value="1.13950425686392" />
+      <entry key="S2" value="2.6090065099377213" />
+      <entry key="S5" value="4.347196642755618" />
+      <entry key="S10" value="5.907332172043622" />
+      <entry key="S30" value="9.266237186562767" />
+      <entry key="S60" value="12.841143480405432" />
+      <entry key="M2" value="17.37216941875717" />
+      <entry key="M5" value="23.120878644039525" />
+      <entry key="M10" value="31.470621505795492" />
+      <entry key="M15" value="44.19691004895281" />
+      <entry key="M30" value="88.02612128762091" />
+      <entry key="H1" value="146.2018945613266" />
+      <entry key="H2" value="195.51004900310818" />
+      <entry key="H4" value="227.91911533525226" />
+      <entry key="D1" value="259.96566468870077" />
+      <entry key="W1" value="265.98151255979366" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="5.733089592249095E-93" />
-      <entry key="MS500" value="3.5618673841639237E-19" />
-      <entry key="S2" value="2.44297732744233E-5" />
-      <entry key="S5" value="0.014294460686484727" />
-      <entry key="S10" value="0.11955954878470489" />
-      <entry key="S30" value="0.49777100571184846" />
-      <entry key="S60" value="0.8091265129869843" />
-      <entry key="M2" value="1.4913671795688987" />
-      <entry key="M5" value="3.3800695969898547" />
-      <entry key="M10" value="5.594471841742765" />
-      <entry key="M15" value="7.061892763813518" />
-      <entry key="M30" value="9.334189857609514" />
-      <entry key="H1" value="10.941092510303243" />
-      <entry key="H2" value="11.905773549971029" />
-      <entry key="H4" value="12.435520374926782" />
-      <entry key="D1" value="12.903401218304593" />
-      <entry key="W1" value="12.986137042980333" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="7.39706677285519E-98" />
+      <entry key="S2" value="5.215126950022157E-25" />
+      <entry key="S5" value="1.936074804950743E-10" />
+      <entry key="S10" value="1.3998958417752031E-5" />
+      <entry key="S30" value="0.028447560870470963" />
+      <entry key="S60" value="0.22138614698876594" />
+      <entry key="M2" value="0.6512972723227869" />
+      <entry key="M5" value="1.2762712297975354" />
+      <entry key="M10" value="1.833229237779047" />
+      <entry key="M15" value="2.5853055228178268" />
+      <entry key="M30" value="5.125062839613823" />
+      <entry key="H1" value="8.40280064279601" />
+      <entry key="H2" value="11.12305229936005" />
+      <entry key="H4" value="12.889204168094611" />
+      <entry key="D1" value="14.621462113529255" />
+      <entry key="W1" value="14.945228243576969" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.05328968073549728" />
-      <entry key="MS500" value="0.5563250602924231" />
-      <entry key="S2" value="0.8640758254261135" />
-      <entry key="S5" value="1.0173926038606105" />
-      <entry key="S10" value="1.430487356012529" />
-      <entry key="S30" value="3.035864991091701" />
-      <entry key="S60" value="4.784783622969454" />
-      <entry key="M2" value="9.29845457733404" />
-      <entry key="M5" value="29.95782285217521" />
-      <entry key="M10" value="66.82665619208271" />
-      <entry key="M15" value="95.20610707833977" />
-      <entry key="M30" value="142.47294762858314" />
-      <entry key="H1" value="177.5590481502014" />
-      <entry key="H2" value="199.1318559169785" />
-      <entry key="H4" value="211.12116078351272" />
-      <entry key="D1" value="221.78873634179496" />
-      <entry key="W1" value="223.68247749204997" />
+      <entry key="MS100" value="2.3455675895928728E-4" />
+      <entry key="MS500" value="0.300694060993523" />
+      <entry key="S2" value="2.092890862026072" />
+      <entry key="S5" value="3.9377297494260515" />
+      <entry key="S10" value="5.584537854290687" />
+      <entry key="S30" value="9.079073291967973" />
+      <entry key="S60" value="12.881168799283975" />
+      <entry key="M2" value="17.879163671267555" />
+      <entry key="M5" value="24.313541936370758" />
+      <entry key="M10" value="33.25368754707453" />
+      <entry key="M15" value="46.74356748211273" />
+      <entry key="M30" value="93.12443321471082" />
+      <entry key="H1" value="154.58690105501864" />
+      <entry key="H2" value="206.62243572926286" />
+      <entry key="H4" value="240.8024225731016" />
+      <entry key="D1" value="274.58605273914486" />
+      <entry key="W1" value="280.926584942997" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -111,6 +110,7 @@
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "Python tests.Python tests in main.py.executor": "Run",
+    "Python.activations.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
@@ -171,7 +171,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797918066441</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="complete lesson 1, implement a single neuron and calculate weighted sum plus bias in forward method">
+      <option name="closed" value="true" />
+      <created>1797921300186</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1797921300186</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -196,6 +204,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Initial Commit" />
-    <option name="LAST_COMMIT_MESSAGE" value="Initial Commit" />
+    <MESSAGE value="complete lesson 1, implement a single neuron and calculate weighted sum plus bias in forward method" />
+    <option name="LAST_COMMIT_MESSAGE" value="complete lesson 1, implement a single neuron and calculate weighted sum plus bias in forward method" />
   </component>
 </project>

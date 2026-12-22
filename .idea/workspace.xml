@@ -1,7 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="abd13720-44b7-4097-b015-a4b6993f9295" name="Changes" comment="" />
+    <list default="true" id="abd13720-44b7-4097-b015-a4b6993f9295" name="Changes" comment="Merge branch 'main' of https://github.com/Andrew-Zinzi/neural-network-engine&#10;# Please enter a commit message to explain why this merge is necessary,&#10;# especially if it merges an updated upstream into a topic branch.&#10;#&#10;# Lines starting with '#' will be ignored, and an empty message aborts&#10;# the commit.&#10;&#10;merge everything onto one branch">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/neuron.py" beforeDir="false" afterPath="$PROJECT_DIR$/neuron.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -17,69 +24,81 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Andrew-Zinzi&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Andrew-Zinzi/neural-network-engine.git&quot;,
+    &quot;accountId&quot;: &quot;5055ba26-7f9b-47e6-9f38-0b23411133f1&quot;
+  }
+}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0223430679365477" />
-      <entry key="MS500" value="1.7190960635807158" />
-      <entry key="S2" value="3.627971138713902" />
-      <entry key="S5" value="4.914041567306598" />
-      <entry key="S10" value="6.231108920107776" />
-      <entry key="S30" value="9.397030448227357" />
-      <entry key="S60" value="11.18479156647726" />
-      <entry key="M2" value="12.41945381047531" />
-      <entry key="M5" value="13.318147709661984" />
-      <entry key="M10" value="13.64998147485242" />
-      <entry key="M15" value="13.764566961434907" />
-      <entry key="M30" value="13.881222456258223" />
-      <entry key="H1" value="13.94034265721334" />
-      <entry key="H2" value="13.970103765979257" />
-      <entry key="H4" value="13.985034939494332" />
-      <entry key="D1" value="13.997503465484648" />
-      <entry key="W1" value="13.99964329441212" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000000000235" />
+      <entry key="S2" value="1.00062838417097" />
+      <entry key="S5" value="1.0791541136322913" />
+      <entry key="S10" value="1.4095610681248083" />
+      <entry key="S30" value="2.6475983276188444" />
+      <entry key="S60" value="4.062324870085448" />
+      <entry key="M2" value="7.879768163993918" />
+      <entry key="M5" value="26.64132895293995" />
+      <entry key="M10" value="61.282841171511414" />
+      <entry key="M15" value="88.18544030516735" />
+      <entry key="M30" value="133.16470350170187" />
+      <entry key="H1" value="166.63270863847373" />
+      <entry key="H2" value="187.2339784836694" />
+      <entry key="H4" value="198.68972922495098" />
+      <entry key="D1" value="208.88603714624864" />
+      <entry key="W1" value="210.69644125506824" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
+      <entry key="MS100" value="5.733089592249095E-93" />
+      <entry key="MS500" value="3.5618673841639237E-19" />
+      <entry key="S2" value="2.44297732744233E-5" />
+      <entry key="S5" value="0.014294460686484727" />
+      <entry key="S10" value="0.11955954878470489" />
+      <entry key="S30" value="0.49777100571184846" />
+      <entry key="S60" value="0.8091265129869843" />
+      <entry key="M2" value="1.4913671795688987" />
+      <entry key="M5" value="3.3800695969898547" />
+      <entry key="M10" value="5.594471841742765" />
+      <entry key="M15" value="7.061892763813518" />
+      <entry key="M30" value="9.334189857609514" />
+      <entry key="H1" value="10.941092510303243" />
+      <entry key="H2" value="11.905773549971029" />
+      <entry key="H4" value="12.435520374926782" />
+      <entry key="D1" value="12.903401218304593" />
+      <entry key="W1" value="12.986137042980333" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9805514126776012" />
-      <entry key="MS500" value="1.7049300294803715" />
-      <entry key="S2" value="3.6212438014715613" />
-      <entry key="S5" value="4.908002215078601" />
-      <entry key="S10" value="6.218743817972476" />
-      <entry key="S30" value="9.380375879829161" />
-      <entry key="S60" value="11.171552135509902" />
-      <entry key="M2" value="12.410813005048613" />
-      <entry key="M5" value="13.314037362944735" />
-      <entry key="M10" value="13.647798836841623" />
-      <entry key="M15" value="13.763081980351007" />
-      <entry key="M30" value="13.880464609087129" />
-      <entry key="H1" value="13.939959815122021" />
-      <entry key="H2" value="13.969911355202154" />
-      <entry key="H4" value="13.984938485397953" />
-      <entry key="D1" value="13.997487355150392" />
-      <entry key="W1" value="13.999640992085766" />
+      <entry key="MS100" value="0.05328968073549728" />
+      <entry key="MS500" value="0.5563250602924231" />
+      <entry key="S2" value="0.8640758254261135" />
+      <entry key="S5" value="1.0173926038606105" />
+      <entry key="S10" value="1.430487356012529" />
+      <entry key="S30" value="3.035864991091701" />
+      <entry key="S60" value="4.784783622969454" />
+      <entry key="M2" value="9.29845457733404" />
+      <entry key="M5" value="29.95782285217521" />
+      <entry key="M10" value="66.82665619208271" />
+      <entry key="M15" value="95.20610707833977" />
+      <entry key="M30" value="142.47294762858314" />
+      <entry key="H1" value="177.5590481502014" />
+      <entry key="H2" value="199.1318559169785" />
+      <entry key="H4" value="211.12116078351272" />
+      <entry key="D1" value="221.78873634179496" />
+      <entry key="W1" value="223.68247749204997" />
     </decayedShown>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 7,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3Nodff2tgUZi3z2vQ4IE91hVsS5" />
   <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="2" id="Add" />
@@ -91,16 +110,18 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python tests.Python tests in main.py.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "main",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "preferences.lookFeel"
   }
 }]]></component>
   <component name="SharedIndexes">
@@ -142,7 +163,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797917628666</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="Initial Commit">
+      <option name="closed" value="true" />
+      <created>1797918066441</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1797918066441</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -153,7 +182,13 @@
       <map>
         <entry key="MAIN">
           <value>
-            <State />
+            <State>
+              <option name="CUSTOM_BOOLEAN_PROPERTIES">
+                <map>
+                  <entry key="Show.Git.Branches" value="true" />
+                </map>
+              </option>
+            </State>
           </value>
         </entry>
       </map>

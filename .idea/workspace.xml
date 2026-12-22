@@ -4,9 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="abd13720-44b7-4097-b015-a4b6993f9295" name="Changes" comment="complete lesson 1, implement a single neuron and calculate weighted sum plus bias in forward method">
-      <change afterPath="$PROJECT_DIR$/activations.py" afterDir="false" />
+    <list default="true" id="abd13720-44b7-4097-b015-a4b6993f9295" name="Changes" comment="lesson 2, implement various activation functions including, reLU, sigmoid, tanh, and identity">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/neuron.py" beforeDir="false" afterPath="$PROJECT_DIR$/neuron.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -37,61 +38,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000007369075865" />
-      <entry key="MS500" value="1.13950425686392" />
-      <entry key="S2" value="2.6090065099377213" />
-      <entry key="S5" value="4.347196642755618" />
-      <entry key="S10" value="5.907332172043622" />
-      <entry key="S30" value="9.266237186562767" />
-      <entry key="S60" value="12.841143480405432" />
-      <entry key="M2" value="17.37216941875717" />
-      <entry key="M5" value="23.120878644039525" />
-      <entry key="M10" value="31.470621505795492" />
-      <entry key="M15" value="44.19691004895281" />
-      <entry key="M30" value="88.02612128762091" />
-      <entry key="H1" value="146.2018945613266" />
-      <entry key="H2" value="195.51004900310818" />
-      <entry key="H4" value="227.91911533525226" />
-      <entry key="D1" value="259.96566468870077" />
-      <entry key="W1" value="265.98151255979366" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="1.1547659273329446E-89" />
+      <entry key="S2" value="5.829395082382675E-23" />
+      <entry key="S5" value="1.2771720225771972E-9" />
+      <entry key="S10" value="3.5739544265357024E-5" />
+      <entry key="S30" value="0.03794981599304555" />
+      <entry key="S60" value="0.4418121402440521" />
+      <entry key="M2" value="3.115268734936206" />
+      <entry key="M5" value="16.165306880756216" />
+      <entry key="M10" value="34.19666405878746" />
+      <entry key="M15" value="49.78180644740774" />
+      <entry key="M30" value="95.21007317402159" />
+      <entry key="H1" value="159.8310253568377" />
+      <entry key="H2" value="219.55725556663447" />
+      <entry key="H4" value="260.99065879658485" />
+      <entry key="D1" value="303.4827936020126" />
+      <entry key="W1" value="311.61792289575084" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="7.39706677285519E-98" />
-      <entry key="S2" value="5.215126950022157E-25" />
-      <entry key="S5" value="1.936074804950743E-10" />
-      <entry key="S10" value="1.3998958417752031E-5" />
-      <entry key="S30" value="0.028447560870470963" />
-      <entry key="S60" value="0.22138614698876594" />
-      <entry key="M2" value="0.6512972723227869" />
-      <entry key="M5" value="1.2762712297975354" />
-      <entry key="M10" value="1.833229237779047" />
-      <entry key="M15" value="2.5853055228178268" />
-      <entry key="M30" value="5.125062839613823" />
-      <entry key="H1" value="8.40280064279601" />
-      <entry key="H2" value="11.12305229936005" />
-      <entry key="H4" value="12.889204168094611" />
-      <entry key="D1" value="14.621462113529255" />
-      <entry key="W1" value="14.945228243576969" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000000050044493" />
+      <entry key="S10" value="1.0001025914361314" />
+      <entry key="S30" value="1.0905821842444818" />
+      <entry key="S60" value="1.5688473735811925" />
+      <entry key="M2" value="2.677315915007175" />
+      <entry key="M5" value="4.808931913484853" />
+      <entry key="M10" value="6.543737361184211" />
+      <entry key="M15" value="7.705443370969514" />
+      <entry key="M30" value="10.60285975961271" />
+      <entry key="H1" value="14.407613476299593" />
+      <entry key="H2" value="17.805364020101475" />
+      <entry key="H4" value="20.123297156081875" />
+      <entry key="D1" value="22.475956430885173" />
+      <entry key="W1" value="22.92395983393756" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.3455675895928728E-4" />
-      <entry key="MS500" value="0.300694060993523" />
-      <entry key="S2" value="2.092890862026072" />
-      <entry key="S5" value="3.9377297494260515" />
-      <entry key="S10" value="5.584537854290687" />
-      <entry key="S30" value="9.079073291967973" />
-      <entry key="S60" value="12.881168799283975" />
-      <entry key="M2" value="17.879163671267555" />
-      <entry key="M5" value="24.313541936370758" />
-      <entry key="M10" value="33.25368754707453" />
-      <entry key="M15" value="46.74356748211273" />
-      <entry key="M30" value="93.12443321471082" />
-      <entry key="H1" value="154.58690105501864" />
-      <entry key="H2" value="206.62243572926286" />
-      <entry key="H4" value="240.8024225731016" />
-      <entry key="D1" value="274.58605273914486" />
-      <entry key="W1" value="280.926584942997" />
+      <entry key="MS100" value="0.010821167719616593" />
+      <entry key="MS500" value="0.40444067418086954" />
+      <entry key="S2" value="0.7974688102814974" />
+      <entry key="S5" value="0.9134514827729214" />
+      <entry key="S10" value="0.9558748673850344" />
+      <entry key="S30" value="1.110587761787482" />
+      <entry key="S60" value="1.991783726891443" />
+      <entry key="M2" value="5.766917702365032" />
+      <entry key="M5" value="20.94340494594097" />
+      <entry key="M10" value="40.709388764346144" />
+      <entry key="M15" value="57.4579993542872" />
+      <entry key="M30" value="105.78827400399396" />
+      <entry key="H1" value="174.22044353479419" />
+      <entry key="H2" value="237.3510668137084" />
+      <entry key="H4" value="281.10736801924986" />
+      <entry key="D1" value="325.9575173161167" />
+      <entry key="W1" value="334.54170299706686" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -179,7 +180,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797921300186</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="lesson 2, implement various activation functions including, reLU, sigmoid, tanh, and identity">
+      <option name="closed" value="true" />
+      <created>1797923512323</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1797923512323</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -205,6 +214,7 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Initial Commit" />
     <MESSAGE value="complete lesson 1, implement a single neuron and calculate weighted sum plus bias in forward method" />
-    <option name="LAST_COMMIT_MESSAGE" value="complete lesson 1, implement a single neuron and calculate weighted sum plus bias in forward method" />
+    <MESSAGE value="lesson 2, implement various activation functions including, reLU, sigmoid, tanh, and identity" />
+    <option name="LAST_COMMIT_MESSAGE" value="lesson 2, implement various activation functions including, reLU, sigmoid, tanh, and identity" />
   </component>
 </project>

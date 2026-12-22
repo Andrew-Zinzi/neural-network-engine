@@ -1,7 +1,10 @@
+from activations import identity
+
 class Neuron:
-    def __init__(self, weights, bias=0):
+    def __init__(self, weights, bias=0, activation=identity):
         self.weights =  weights
         self.bias = bias
+        self.activation = activation
 
     def forward(self, inputs):
         if len(inputs) != len(self.weights):
@@ -11,4 +14,4 @@ class Neuron:
         for i in range(len(inputs)):
             output += self.weights[i] * inputs[i]
 
-        return output + self.bias
+        return self.activation(output + self.bias)

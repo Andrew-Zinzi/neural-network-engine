@@ -15,3 +15,6 @@ class Neuron:
             output += self.weights[i] * inputs[i]
 
         return self.activation(output + self.bias)
+
+    def __str__(self):
+        return f"Weights: {self.weights}\nBias: {self.bias}"

@@ -5,9 +5,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="abd13720-44b7-4097-b015-a4b6993f9295" name="Changes" comment="">
+    <list default="true" id="abd13720-44b7-4097-b015-a4b6993f9295" name="Changes" comment="complete lesson 3, implement quick changes to layer constructor">
+      <change afterPath="$PROJECT_DIR$/network.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/layer.py" beforeDir="false" afterPath="$PROJECT_DIR$/layer.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -39,61 +39,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000041650534" />
-      <entry key="MS500" value="1.0259831333150056" />
-      <entry key="S2" value="1.6456573063037254" />
-      <entry key="S5" value="2.267365061779323" />
-      <entry key="S10" value="2.591027391414783" />
-      <entry key="S30" value="2.852884825576484" />
-      <entry key="S60" value="2.9250029648239337" />
-      <entry key="M2" value="2.9661302452125184" />
-      <entry key="M5" value="3.872250081440737" />
-      <entry key="M10" value="10.346583168406445" />
-      <entry key="M15" value="20.20959389088416" />
-      <entry key="M30" value="50.43159630767192" />
-      <entry key="H1" value="89.22656726048487" />
-      <entry key="H2" value="124.3928980651952" />
-      <entry key="H4" value="170.09083795947254" />
-      <entry key="D1" value="390.66567329173756" />
-      <entry key="W1" value="496.3580284440438" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.000001311818903" />
+      <entry key="S5" value="1.004437614315573" />
+      <entry key="S10" value="1.0666154210042464" />
+      <entry key="S30" value="1.405376210916351" />
+      <entry key="S60" value="1.6366937135580693" />
+      <entry key="M2" value="1.8031805560058358" />
+      <entry key="M5" value="3.1126552995586647" />
+      <entry key="M10" value="13.360886119083698" />
+      <entry key="M15" value="27.78752483376718" />
+      <entry key="M30" value="63.35067641134222" />
+      <entry key="H1" value="108.95734244789398" />
+      <entry key="H2" value="169.2143248834156" />
+      <entry key="H4" value="244.23907757948777" />
+      <entry key="D1" value="518.8775657851004" />
+      <entry key="W1" value="653.7972340471639" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="4.4280992138115613E-206" />
-      <entry key="S5" value="7.219164488667074E-83" />
-      <entry key="S10" value="8.496732956817497E-42" />
-      <entry key="S30" value="2.1053513106629402E-14" />
-      <entry key="S60" value="1.767582934107217E-7" />
-      <entry key="M2" value="6.680837231056766E-4" />
-      <entry key="M5" value="0.130815117632536" />
-      <entry key="M10" value="0.9435716318343274" />
-      <entry key="M15" value="2.099912508620424" />
-      <entry key="M30" value="5.8243518613453" />
-      <entry key="H1" value="11.025660378466945" />
-      <entry key="H2" value="15.865329221531896" />
-      <entry key="H4" value="20.6955562460783" />
-      <entry key="D1" value="37.192770643923524" />
-      <entry key="W1" value="44.51561264706293" />
+      <entry key="S2" value="8.80985929428473E-200" />
+      <entry key="S5" value="2.387829434564993E-80" />
+      <entry key="S10" value="1.5567003892622441E-40" />
+      <entry key="S30" value="6.963637187415685E-14" />
+      <entry key="S60" value="4.1446669054900476E-7" />
+      <entry key="M2" value="0.001172113895267996" />
+      <entry key="M5" value="0.16702949390528526" />
+      <entry key="M10" value="0.9575857871159368" />
+      <entry key="M15" value="1.7457620436904466" />
+      <entry key="M30" value="3.315692462127225" />
+      <entry key="H1" value="5.828484089703075" />
+      <entry key="H2" value="10.86695186693976" />
+      <entry key="H4" value="17.993684901420654" />
+      <entry key="D1" value="40.09294598281619" />
+      <entry key="W1" value="49.968778620850536" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9395227531542832" />
-      <entry key="MS500" value="1.0132572563362163" />
-      <entry key="S2" value="1.6402071703094634" />
-      <entry key="S5" value="2.2642254298932354" />
-      <entry key="S10" value="2.5892032003748975" />
-      <entry key="S30" value="2.852207609687756" />
-      <entry key="S60" value="2.924654949369258" />
-      <entry key="M2" value="2.9665803383052873" />
-      <entry key="M5" value="4.00005110004662" />
-      <entry key="M10" value="11.279889667620553" />
-      <entry key="M15" value="22.294995289802525" />
-      <entry key="M30" value="56.23792621497001" />
-      <entry key="H1" value="100.23647803054735" />
-      <entry key="H2" value="140.24736830857037" />
-      <entry key="H4" value="190.77946740658138" />
-      <entry key="D1" value="427.856400502097" />
-      <entry key="W1" value="540.8732921070266" />
+      <entry key="MS100" value="0.001362054361670317" />
+      <entry key="MS500" value="0.267201497802752" />
+      <entry key="S2" value="0.718969405661001" />
+      <entry key="S5" value="0.8805568752287217" />
+      <entry key="S10" value="1.0009048498195277" />
+      <entry key="S30" value="1.3798263181923947" />
+      <entry key="S60" value="1.6227698033778075" />
+      <entry key="M2" value="1.7969419206178996" />
+      <entry key="M5" value="3.273446073827851" />
+      <entry key="M10" value="14.306072894167968" />
+      <entry key="M15" value="29.517745265587607" />
+      <entry key="M30" value="66.65051894416496" />
+      <entry key="H1" value="114.77255294096562" />
+      <entry key="H2" value="180.07058256036075" />
+      <entry key="H4" value="262.22487546288033" />
+      <entry key="D1" value="558.9679625862939" />
+      <entry key="W1" value="703.7655705867797" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -206,7 +206,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797972178768</updated>
     </task>
-    <option name="localTasksCounter" value="9" />
+    <task id="LOCAL-00009" summary="complete lesson 3, implement quick changes to layer constructor">
+      <option name="closed" value="true" />
+      <created>1797975429264</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1797975429264</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -235,6 +243,7 @@
     <MESSAGE value="lesson 2, implement various activation functions including, reLU, sigmoid, tanh, and identity" />
     <MESSAGE value="lesson 2 complete, implement activation functions into forward method and neuron constructor. activation defaults to indentity (linear)" />
     <MESSAGE value="lesson 3, implement layer class that initializes a layer of n neurons based on num_nuerons" />
-    <option name="LAST_COMMIT_MESSAGE" value="lesson 3, implement layer class that initializes a layer of n neurons based on num_nuerons" />
+    <MESSAGE value="complete lesson 3, implement quick changes to layer constructor" />
+    <option name="LAST_COMMIT_MESSAGE" value="complete lesson 3, implement quick changes to layer constructor" />
   </component>
 </project>

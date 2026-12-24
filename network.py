@@ -22,8 +22,19 @@ class NeuralNetwork:
         #store input and output dimensions
         self.input_dimensions = architecture[0]
         self.output_dimensions = architecture[-1]
+        self.architecture = architecture[:]
+        self.activation_functions = activation_functions[:]
 
         self.layers = [
             Layer(architecture[i-1], architecture[i], activation_functions[i-1])
             for i in range(1, len(architecture))
         ]
+
+    def forward(self, network_input):
+        if len(network_input) != self.input_dimensions:
+            raise ValueError("Input dimensions must match the number of inputs")
+
+        for layer in self.layers:
+            network_input = layer.forward(network_input)
+
+        return network_input

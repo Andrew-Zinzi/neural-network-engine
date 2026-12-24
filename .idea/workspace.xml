@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="AgentSessionsTreeProjectOrder"><![CDATA[{}]]></component>
+  <component name="AgentSessionsTreeProjectOrder">{}</component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="abd13720-44b7-4097-b015-a4b6993f9295" name="Changes" comment="complete lesson 3, implement quick changes to layer constructor">
-      <change afterPath="$PROJECT_DIR$/network.py" afterDir="false" />
+    <list default="true" id="abd13720-44b7-4097-b015-a4b6993f9295" name="Changes" comment="lesson 4, implement neural network class that organizes two lists containing architecture of the network and each layers activation function into an actual neural network with the correct inputs and neurons in each layer">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/network.py" beforeDir="false" afterPath="$PROJECT_DIR$/network.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -41,59 +41,59 @@
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.000001311818903" />
-      <entry key="S5" value="1.004437614315573" />
-      <entry key="S10" value="1.0666154210042464" />
-      <entry key="S30" value="1.405376210916351" />
-      <entry key="S60" value="1.6366937135580693" />
-      <entry key="M2" value="1.8031805560058358" />
-      <entry key="M5" value="3.1126552995586647" />
-      <entry key="M10" value="13.360886119083698" />
-      <entry key="M15" value="27.78752483376718" />
-      <entry key="M30" value="63.35067641134222" />
-      <entry key="H1" value="108.95734244789398" />
-      <entry key="H2" value="169.2143248834156" />
-      <entry key="H4" value="244.23907757948777" />
-      <entry key="D1" value="518.8775657851004" />
-      <entry key="W1" value="653.7972340471639" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000000058273526" />
+      <entry key="S10" value="1.000151601920356" />
+      <entry key="S30" value="1.1407309405230017" />
+      <entry key="S60" value="1.8473697101836564" />
+      <entry key="M2" value="3.200324824046465" />
+      <entry key="M5" value="6.628814961641065" />
+      <entry key="M10" value="16.965299482251176" />
+      <entry key="M15" value="28.576652190219338" />
+      <entry key="M30" value="61.655955473621695" />
+      <entry key="H1" value="115.44835058068013" />
+      <entry key="H2" value="190.25207643391" />
+      <entry key="H4" value="281.4246102088982" />
+      <entry key="D1" value="585.0652763292536" />
+      <entry key="W1" value="732.9547256583822" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="8.80985929428473E-200" />
-      <entry key="S5" value="2.387829434564993E-80" />
-      <entry key="S10" value="1.5567003892622441E-40" />
-      <entry key="S30" value="6.963637187415685E-14" />
-      <entry key="S60" value="4.1446669054900476E-7" />
-      <entry key="M2" value="0.001172113895267996" />
-      <entry key="M5" value="0.16702949390528526" />
-      <entry key="M10" value="0.9575857871159368" />
-      <entry key="M15" value="1.7457620436904466" />
-      <entry key="M30" value="3.315692462127225" />
-      <entry key="H1" value="5.828484089703075" />
-      <entry key="H2" value="10.86695186693976" />
-      <entry key="H4" value="17.993684901420654" />
-      <entry key="D1" value="40.09294598281619" />
-      <entry key="W1" value="49.968778620850536" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="1.833622150646785E-297" />
+      <entry key="S10" value="4.313783119647108E-149" />
+      <entry key="S30" value="4.539979516414066E-50" />
+      <entry key="S60" value="3.3465592009104683E-25" />
+      <entry key="M2" value="1.053232504944032E-12" />
+      <entry key="M5" value="4.019897143233519E-5" />
+      <entry key="M10" value="0.01485554466167367" />
+      <entry key="M15" value="0.10859061816955988" />
+      <entry key="M30" value="0.8269473717849655" />
+      <entry key="H1" value="2.9107669152407105" />
+      <entry key="H2" value="7.679512484596655" />
+      <entry key="H4" value="15.126312370104632" />
+      <entry key="D1" value="38.949641181973945" />
+      <entry key="W1" value="49.762684926284656" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.001362054361670317" />
-      <entry key="MS500" value="0.267201497802752" />
-      <entry key="S2" value="0.718969405661001" />
-      <entry key="S5" value="0.8805568752287217" />
-      <entry key="S10" value="1.0009048498195277" />
-      <entry key="S30" value="1.3798263181923947" />
-      <entry key="S60" value="1.6227698033778075" />
-      <entry key="M2" value="1.7969419206178996" />
-      <entry key="M5" value="3.273446073827851" />
-      <entry key="M10" value="14.306072894167968" />
-      <entry key="M15" value="29.517745265587607" />
-      <entry key="M30" value="66.65051894416496" />
-      <entry key="H1" value="114.77255294096562" />
-      <entry key="H2" value="180.07058256036075" />
-      <entry key="H4" value="262.22487546288033" />
-      <entry key="D1" value="558.9679625862939" />
-      <entry key="W1" value="703.7655705867797" />
+      <entry key="MS100" value="0.006615197752832244" />
+      <entry key="MS500" value="0.3665291892973023" />
+      <entry key="S2" value="0.7780851765554186" />
+      <entry key="S5" value="0.9045047649863613" />
+      <entry key="S10" value="0.9511958621897079" />
+      <entry key="S30" value="1.1206915466685081" />
+      <entry key="S60" value="1.8288004702837954" />
+      <entry key="M2" value="3.183249508858465" />
+      <entry key="M5" value="6.617248634649132" />
+      <entry key="M10" value="16.97150047404573" />
+      <entry key="M15" value="28.67734109557616" />
+      <entry key="M30" value="62.474419768908355" />
+      <entry key="H1" value="118.34983301058439" />
+      <entry key="H2" value="197.92258432476305" />
+      <entry key="H4" value="296.5435357493039" />
+      <entry key="D1" value="624.0123100247251" />
+      <entry key="W1" value="782.7169514888509" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -108,25 +108,25 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python tests.Python tests in main.py.executor": "Run",
-    "Python.activations.executor": "Run",
-    "Python.main.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "main",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "preferences.lookFeel"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python tests.Python tests in main.py.executor&quot;: &quot;Run&quot;,
+    &quot;Python.activations.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -214,7 +214,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797975429264</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="lesson 4, implement neural network class that organizes two lists containing architecture of the network and each layers activation function into an actual neural network with the correct inputs and neurons in each layer">
+      <option name="closed" value="true" />
+      <created>1797987560788</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1797987560788</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -244,6 +252,7 @@
     <MESSAGE value="lesson 2 complete, implement activation functions into forward method and neuron constructor. activation defaults to indentity (linear)" />
     <MESSAGE value="lesson 3, implement layer class that initializes a layer of n neurons based on num_nuerons" />
     <MESSAGE value="complete lesson 3, implement quick changes to layer constructor" />
-    <option name="LAST_COMMIT_MESSAGE" value="complete lesson 3, implement quick changes to layer constructor" />
+    <MESSAGE value="lesson 4, implement neural network class that organizes two lists containing architecture of the network and each layers activation function into an actual neural network with the correct inputs and neurons in each layer" />
+    <option name="LAST_COMMIT_MESSAGE" value="lesson 4, implement neural network class that organizes two lists containing architecture of the network and each layers activation function into an actual neural network with the correct inputs and neurons in each layer" />
   </component>
 </project>

@@ -5,10 +5,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="abd13720-44b7-4097-b015-a4b6993f9295" name="Changes" comment="lesson 4, implement neural network class that organizes two lists containing architecture of the network and each layers activation function into an actual neural network with the correct inputs and neurons in each layer">
+    <list default="true" id="abd13720-44b7-4097-b015-a4b6993f9295" name="Changes" comment="lesson 4, implement NeuralNetwork forward method which takes an initial list of inputs and outputs a list of numbers based on the calculation done by multiple layers of neurons">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/network.py" beforeDir="false" afterPath="$PROJECT_DIR$/network.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -39,61 +38,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0000000058273526" />
-      <entry key="S10" value="1.000151601920356" />
-      <entry key="S30" value="1.1407309405230017" />
-      <entry key="S60" value="1.8473697101836564" />
-      <entry key="M2" value="3.200324824046465" />
-      <entry key="M5" value="6.628814961641065" />
-      <entry key="M10" value="16.965299482251176" />
-      <entry key="M15" value="28.576652190219338" />
-      <entry key="M30" value="61.655955473621695" />
-      <entry key="H1" value="115.44835058068013" />
-      <entry key="H2" value="190.25207643391" />
-      <entry key="H4" value="281.4246102088982" />
-      <entry key="D1" value="585.0652763292536" />
-      <entry key="W1" value="732.9547256583822" />
+      <entry key="MS100" value="2.07116407542477" />
+      <entry key="MS500" value="5.303851591319465" />
+      <entry key="S2" value="9.376316893793476" />
+      <entry key="S5" value="12.053900057215559" />
+      <entry key="S10" value="13.405334485212903" />
+      <entry key="S30" value="18.60340034667831" />
+      <entry key="S60" value="30.58059362587609" />
+      <entry key="M2" value="49.22257981673855" />
+      <entry key="M5" value="81.11356940160883" />
+      <entry key="M10" value="104.80238815977862" />
+      <entry key="M15" value="117.3084257480998" />
+      <entry key="M30" value="143.6392352751512" />
+      <entry key="H1" value="202.16073142218065" />
+      <entry key="H2" value="323.46325290055177" />
+      <entry key="H4" value="495.1526021103998" />
+      <entry key="D1" value="971.9784764252845" />
+      <entry key="W1" value="1189.2177336355307" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="1.833622150646785E-297" />
-      <entry key="S10" value="4.313783119647108E-149" />
-      <entry key="S30" value="4.539979516414066E-50" />
-      <entry key="S60" value="3.3465592009104683E-25" />
-      <entry key="M2" value="1.053232504944032E-12" />
-      <entry key="M5" value="4.019897143233519E-5" />
-      <entry key="M10" value="0.01485554466167367" />
-      <entry key="M15" value="0.10859061816955988" />
-      <entry key="M30" value="0.8269473717849655" />
-      <entry key="H1" value="2.9107669152407105" />
-      <entry key="H2" value="7.679512484596655" />
-      <entry key="H4" value="15.126312370104632" />
-      <entry key="D1" value="38.949641181973945" />
-      <entry key="W1" value="49.762684926284656" />
+      <entry key="MS500" value="2.078383415732672E-230" />
+      <entry key="S2" value="3.796919740382814E-58" />
+      <entry key="S5" value="1.0759016432419062E-23" />
+      <entry key="S10" value="3.280408209966576E-12" />
+      <entry key="S30" value="1.553793409605314E-4" />
+      <entry key="S60" value="0.014796804444293609" />
+      <entry key="M2" value="0.16146855518073394" />
+      <entry key="M5" value="0.7184453690096468" />
+      <entry key="M10" value="1.1952034519237202" />
+      <entry key="M15" value="1.4199235400774985" />
+      <entry key="M30" value="1.818526951509309" />
+      <entry key="H1" value="3.228297192803776" />
+      <entry key="H2" value="7.636666312268831" />
+      <entry key="H4" value="16.24080977843944" />
+      <entry key="D1" value="47.058664468945274" />
+      <entry key="W1" value="61.87145704249396" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.006615197752832244" />
-      <entry key="MS500" value="0.3665291892973023" />
-      <entry key="S2" value="0.7780851765554186" />
-      <entry key="S5" value="0.9045047649863613" />
-      <entry key="S10" value="0.9511958621897079" />
-      <entry key="S30" value="1.1206915466685081" />
-      <entry key="S60" value="1.8288004702837954" />
-      <entry key="M2" value="3.183249508858465" />
-      <entry key="M5" value="6.617248634649132" />
-      <entry key="M10" value="16.97150047404573" />
-      <entry key="M15" value="28.67734109557616" />
-      <entry key="M30" value="62.474419768908355" />
-      <entry key="H1" value="118.34983301058439" />
-      <entry key="H2" value="197.92258432476305" />
-      <entry key="H4" value="296.5435357493039" />
-      <entry key="D1" value="624.0123100247251" />
-      <entry key="W1" value="782.7169514888509" />
+      <entry key="MS100" value="2.0426497475556586" />
+      <entry key="MS500" value="5.2891665593971755" />
+      <entry key="S2" value="9.369819978094029" />
+      <entry key="S5" value="12.050558467698252" />
+      <entry key="S10" value="13.4034751020883" />
+      <entry key="S30" value="18.602401033725563" />
+      <entry key="S60" value="30.590126291453853" />
+      <entry key="M2" value="49.36203156880178" />
+      <entry key="M5" value="81.79185164166648" />
+      <entry key="M10" value="105.96239918965631" />
+      <entry key="M15" value="118.69862109540108" />
+      <entry key="M30" value="145.43392958512314" />
+      <entry key="H1" value="205.36689670166706" />
+      <entry key="H2" value="331.08002030056895" />
+      <entry key="H4" value="511.3777741162755" />
+      <entry key="D1" value="1019.0322136308645" />
+      <entry key="W1" value="1251.0883507521178" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -222,7 +221,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797987560788</updated>
     </task>
-    <option name="localTasksCounter" value="11" />
+    <task id="LOCAL-00011" summary="lesson 4, implement NeuralNetwork forward method which takes an initial list of inputs and outputs a list of numbers based on the calculation done by multiple layers of neurons">
+      <option name="closed" value="true" />
+      <created>1798145389296</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1798145389296</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -253,6 +260,7 @@
     <MESSAGE value="lesson 3, implement layer class that initializes a layer of n neurons based on num_nuerons" />
     <MESSAGE value="complete lesson 3, implement quick changes to layer constructor" />
     <MESSAGE value="lesson 4, implement neural network class that organizes two lists containing architecture of the network and each layers activation function into an actual neural network with the correct inputs and neurons in each layer" />
-    <option name="LAST_COMMIT_MESSAGE" value="lesson 4, implement neural network class that organizes two lists containing architecture of the network and each layers activation function into an actual neural network with the correct inputs and neurons in each layer" />
+    <MESSAGE value="lesson 4, implement NeuralNetwork forward method which takes an initial list of inputs and outputs a list of numbers based on the calculation done by multiple layers of neurons" />
+    <option name="LAST_COMMIT_MESSAGE" value="lesson 4, implement NeuralNetwork forward method which takes an initial list of inputs and outputs a list of numbers based on the calculation done by multiple layers of neurons" />
   </component>
 </project>

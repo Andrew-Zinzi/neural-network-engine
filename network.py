@@ -1,5 +1,6 @@
 from layer import Layer
 from activations import identity
+from losses import *
 
 class NeuralNetwork:
     def __init__(self, architecture, activation_functions=None):
@@ -32,9 +33,28 @@ class NeuralNetwork:
 
     def forward(self, network_input):
         if len(network_input) != self.input_dimensions:
-            raise ValueError("Input dimensions must match the number of inputs")
+            raise ValueError("Inputs and Targets must contain the same amount of samples")
 
         for layer in self.layers:
             network_input = layer.forward(network_input)
 
         return network_input
+    
+    def evaluate(self, inputs, targets, loss_function):
+        if len(inputs) != len(targets):
+            raise ValueError("Inputs and Targets must have the same amount of samples")
+        if len(inputs) == 0:
+            raise ValueError("Inputs and Targets must not be empty")
+        if not callable(loss_function):
+            raise ValueError("Loss function must be a callable function")
+
+        loss_accumulator = 0.0
+
+        for input_sample, target_sample in zip(inputs, targets):
+            if self.output_dimensions != len(target_sample):
+                raise ValueError("Target must match the output dimensions of the network")
+
+            prediction = self.forward(input_sample)
+            loss_accumulator += loss_function(prediction, target_sample)
+
+        return loss_accumulator / len(inputs)

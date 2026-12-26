@@ -41,6 +41,7 @@ class NeuralNetwork:
         return network_input
     
     def evaluate(self, inputs, targets, loss_function):
+        """Evaluates the model on inputs and targets, returning loss"""
         if len(inputs) != len(targets):
             raise ValueError("Inputs and Targets must have the same amount of samples")
         if len(inputs) == 0:

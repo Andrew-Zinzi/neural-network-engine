@@ -7,10 +7,17 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="abd13720-44b7-4097-b015-a4b6993f9295" name="Changes" comment="lesson 4 complete, test all edge casess and implementations, all tests pass">
+      <change afterPath="$PROJECT_DIR$/tests/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_activations.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_layer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_losses.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_network.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_neuron.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/neural-network-engine.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/neural-network-engine.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/layer.py" beforeDir="false" afterPath="$PROJECT_DIR$/layer.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/losses.py" beforeDir="false" afterPath="$PROJECT_DIR$/losses.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/network.py" beforeDir="false" afterPath="$PROJECT_DIR$/network.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -42,61 +49,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.000000000000001" />
-      <entry key="S2" value="1.0002231516617752" />
-      <entry key="S5" value="1.0505849005963244" />
-      <entry key="S10" value="1.3431500928279523" />
-      <entry key="S30" value="2.610396562172858" />
-      <entry key="S60" value="4.4711618105205035" />
-      <entry key="M2" value="8.22520672180092" />
-      <entry key="M5" value="20.083328364498634" />
-      <entry key="M10" value="37.63175315556415" />
-      <entry key="M15" value="52.42239876612218" />
-      <entry key="M30" value="95.92790240447805" />
-      <entry key="H1" value="180.62094248062783" />
-      <entry key="H2" value="328.83594603430316" />
-      <entry key="H4" value="539.4417765868237" />
-      <entry key="D1" value="1118.7669008295416" />
-      <entry key="W1" value="1379.0556350973989" />
+      <entry key="MS100" value="1.000001275379509" />
+      <entry key="MS500" value="1.09400123625719" />
+      <entry key="S2" value="2.0567051275538306" />
+      <entry key="S5" value="3.812515371998906" />
+      <entry key="S10" value="5.86103199274126" />
+      <entry key="S30" value="8.711119891238628" />
+      <entry key="S60" value="9.923631763064954" />
+      <entry key="M2" value="12.407652541982639" />
+      <entry key="M5" value="29.689373127276042" />
+      <entry key="M10" value="59.37739419805085" />
+      <entry key="M15" value="83.12496919984859" />
+      <entry key="M30" value="148.93424744737933" />
+      <entry key="H1" value="276.0399517707884" />
+      <entry key="H2" value="484.6776463628491" />
+      <entry key="H4" value="770.3921049148604" />
+      <entry key="D1" value="1529.371150487145" />
+      <entry key="W1" value="1861.858097811579" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.1854417380018804E-8" />
-      <entry key="MS500" value="0.025988190574215822" />
-      <entry key="S2" value="0.4015078222550412" />
-      <entry key="S5" value="0.6941888028328375" />
-      <entry key="S10" value="0.8331799342764263" />
-      <entry key="S30" value="0.9414639157206862" />
-      <entry key="S60" value="1.0015493891331835" />
-      <entry key="M2" value="1.2546218693525064" />
-      <entry key="M5" value="2.1375471871199947" />
-      <entry key="M10" value="3.044858646866012" />
-      <entry key="M15" value="3.5796060680917123" />
-      <entry key="M30" value="4.547704461929216" />
-      <entry key="H1" value="5.998566718477517" />
-      <entry key="H2" value="9.648842228344234" />
-      <entry key="H4" value="17.743834031559867" />
-      <entry key="D1" value="50.71283363740916" />
-      <entry key="W1" value="67.42375293016269" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="1.5029560449092344E-114" />
+      <entry key="S2" value="3.501358418811392E-29" />
+      <entry key="S5" value="4.146623722754339E-12" />
+      <entry key="S10" value="2.0363260354752465E-6" />
+      <entry key="S30" value="0.01267503317380051" />
+      <entry key="S60" value="0.11258414538779883" />
+      <entry key="M2" value="0.33678893011293065" />
+      <entry key="M5" value="0.7712090657406343" />
+      <entry key="M10" value="1.4430777313279497" />
+      <entry key="M15" value="2.167431513665479" />
+      <entry key="M30" value="5.16777965669146" />
+      <entry key="H1" value="11.591892905581629" />
+      <entry key="H2" value="20.713636974235495" />
+      <entry key="H4" value="32.8842272683007" />
+      <entry key="D1" value="73.3870251287593" />
+      <entry key="W1" value="93.63657865780667" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="3.938680583150067E-4" />
-      <entry key="MS500" value="0.21500688532677525" />
-      <entry key="S2" value="0.9600465316505103" />
-      <entry key="S5" value="1.499668899789683" />
-      <entry key="S10" value="2.010332643086943" />
-      <entry key="S30" value="3.4532012755113173" />
-      <entry key="S60" value="5.394914868901736" />
-      <entry key="M2" value="9.416745267213518" />
-      <entry key="M5" value="22.172331159501695" />
-      <entry key="M10" value="40.637452482226124" />
-      <entry key="M15" value="55.968459061731075" />
-      <entry key="M30" value="100.44984278194335" />
-      <entry key="H1" value="186.59773888595677" />
-      <entry key="H2" value="338.4650910381749" />
-      <entry key="H4" value="557.1692574772936" />
-      <entry key="D1" value="1169.4741920007916" />
-      <entry key="W1" value="1446.4784302556307" />
+      <entry key="MS100" value="1.4255933200734368E-6" />
+      <entry key="MS500" value="0.11772721683428625" />
+      <entry key="S2" value="1.4129822686370077" />
+      <entry key="S5" value="3.4394825267899507" />
+      <entry key="S10" value="5.622013362419552" />
+      <entry key="S30" value="8.61837659237256" />
+      <entry key="S60" value="9.97582028433873" />
+      <entry key="M2" value="12.708741704150171" />
+      <entry key="M5" value="30.43525297213434" />
+      <entry key="M10" value="60.79453778594431" />
+      <entry key="M15" value="85.26706867111281" />
+      <entry key="M30" value="154.07673423431717" />
+      <entry key="H1" value="287.60536503464544" />
+      <entry key="H2" value="505.36589802272573" />
+      <entry key="H4" value="803.2550046386024" />
+      <entry key="D1" value="1602.7508964446947" />
+      <entry key="W1" value="1955.4934192040198" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -115,6 +122,11 @@
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "Python tests.Python tests in main.py.executor": "Run",
+    "Python tests.Python tests in test_activations.py.executor": "Run",
+    "Python tests.Python tests in test_layer.py.executor": "Run",
+    "Python tests.Python tests in test_losses.py.executor": "Run",
+    "Python tests.Python tests in test_network.py.executor": "Run",
+    "Python tests.Python tests in test_neuron.py.executor": "Run",
     "Python.activations.executor": "Run",
     "Python.losses.executor": "Run",
     "Python.main.executor": "Run",

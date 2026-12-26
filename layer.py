@@ -6,7 +6,7 @@ class Layer:
     def __init__(self, num_inputs, num_neurons, activation_function=identity):
         if type(num_inputs) is not int or type(num_neurons) is not int:
             raise ValueError("num_inputs and num_neurons must be integers")
-        if num_neurons <= 0:
+        if num_neurons <= 0 or num_inputs <= 0:
             raise ValueError("num_neurons and num_inputs must be positive")
         self.num_inputs = num_inputs
         self.neurons = [
